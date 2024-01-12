@@ -1,4 +1,3 @@
-I grundlæggende programmering lærte vi de basale principer i programmering med C#...
 # Målpinde
 ## H1
 1. Eleven kan anvende et programmeringssprog til at udarbejde mindre konsol programmer, herunder fejlfinde og teste dem (overordnet mål som punkt 1-12 dækker).
