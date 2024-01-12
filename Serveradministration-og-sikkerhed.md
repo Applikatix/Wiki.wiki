@@ -1,5 +1,5 @@
 # Målpinde
-
+## H2
 1. Eleven kan installere og konfigurere et client-serversystem.
 2. Eleven kan installere og konfigurere Active Directory domain service.
 3. Eleven kan konfigurere domæner og domæneskove og redegøre for trusts og sites. Eleven kan oprette og administrere bruger- og gruppekonti, samt styre rettigheder til forskellige ressourcer.
