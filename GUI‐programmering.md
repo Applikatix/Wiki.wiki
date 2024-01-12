@@ -1,5 +1,5 @@
 # Målpinde
-
+## H2
 2. Eleven kan implementere en grafisk brugergrænseflade, som understøtter et eller flere funktionelle krav.
 3. Eleven kan anvende forskellige typer af layout containers.
 4. Eleven kan udvælge og konfigurere de korrekte kontroller til at understøtte et eller flere funktionelle krav.
