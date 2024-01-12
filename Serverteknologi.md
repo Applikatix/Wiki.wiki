@@ -1,5 +1,5 @@
 # Målpinde
-
+## H2
 1. Lærlingen kan installere og konfigurere et serversystem og anvende serversystemets netværksservices og -funktioner, herunder DHCP, DNS og Firewall/Routing.
 2. Lærlingen kan delegere zoner mellem flere DNS-servere.
 3. Lærlingen kan konfigurere og opsætte serveroperativsystemet i forhold til fjernadgang og VPN.
