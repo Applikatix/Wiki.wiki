@@ -90,14 +90,14 @@ DROP DATABASE testDB;
 * `DELETE FROM [tabel] WHERE betingelse`
 * `UPDATE [tabel] SET [kolonne] = værdi, ... WHERE betingelse`
 ### Select
-`SELECT [kolonne], ... FROM [tabel] ..`
-`SELECT * FROM [tabel] ..`
+* `SELECT [kolonne], ... FROM [tabel] ..`
+* `SELECT * FROM [tabel] ..`
 
-`SELECT ..`
-`SELECT DISTINCT ..`
-`SELECT TOP int ..`
-`SELECT TOP int PERCENT ..`
+* `SELECT ..`
+* `SELECT DISTINCT ..`
+* `SELECT TOP int ..`
+* `SELECT TOP int PERCENT ..`
 
-`WHERE betingelse`
-`[[INNER|LEFT|RIGHT|FULL]] JOIN [tabel] ON [tabel].[kolonne] = [tabel].[kolonne]`
-`ORDER BY [kolonne] [[ASC|DESC]], ...
+* `WHERE betingelse`
+* `[[INNER|LEFT|RIGHT|FULL]] JOIN [tabel] ON [tabel].[kolonne] = [tabel].[kolonne]`
+* `ORDER BY [kolonne] [[ASC|DESC]], ...`
