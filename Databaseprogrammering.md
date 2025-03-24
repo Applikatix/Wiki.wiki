@@ -68,7 +68,7 @@ DROP DATABASE testDB;
   * `NOT NULL`
   * `UNIQUE`
   * `PRIMARY KEY`
-  * `FOREIGN KEY REFERENCES [tabel]([kolonne])`
+  * `FOREIGN KEY REFERENCES [tabel]([kolonne], ...)`
   * `CHECK ([betingelse])`
   * `DEFAULT værdi`
   * `IDENTITY(int,int)`
